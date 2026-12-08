@@ -61,3 +61,8 @@ Paste this exact anchor block at the top of every scene prompt in **Google Veo 3
 ### Español (`ES-MX` & `ES-ES`)
 - [Guía México y LATAM: Canales Sin Rostro en TikTok (1min+) y Micro-Servicios IA por WhatsApp](https://telegra.ph/Guia-Mexico-y-LATAM-Canales-Sin-Rostro-en-TikTok-1min-y-Micro-Servicios-IA-por-WhatsApp-12-07)
 - [Guía España y Europa: Subnichos Faceless de Alto RPM en Euros y Prompts Veo 3.1 Consistentes](https://telegra.ph/Guia-Espana-y-Europa-Subnichos-Faceless-de-Alto-RPM-en-Euros-y-Prompts-Veo-31-Consistentes-12-07)
+
+### Remote Jobs, Price-Bug Coupons & Telegram Ad Network Guides
+- [Guia Vagas Remotas Home Office & Currículo ATS (PT-BR)](https://telegra.ph/Guia-2026-Vagas-Remotas-Home-Office-no-Brasil-e-em-Dolar-Sem-Ingles-Fluente--Curriculo-ATS-12-08)
+- [2026 Verified Remote Jobs & Async AI Micro-Gigs Blueprint (EN)](https://telegra.ph/2026-Verified-Remote-Jobs--Async-AI-Micro-Gigs-Blueprint--Free-ATS-Resume-Playbook-12-08)
+- [Sniper de Bugs de Preço, Cupons & Divulga Turbo 24h (PT-BR)](https://telegra.ph/Sniper-de-Bugs-de-Preco-Cupons-Ocultos--Como-Divulgar-Links-Automaticamente-no-Telegram-24h-12-08)
