@@ -66,3 +66,8 @@ Paste this exact anchor block at the top of every scene prompt in **Google Veo 3
 - [Guia Vagas Remotas Home Office & Currículo ATS (PT-BR)](https://telegra.ph/Guia-2026-Vagas-Remotas-Home-Office-no-Brasil-e-em-Dolar-Sem-Ingles-Fluente--Curriculo-ATS-12-08)
 - [2026 Verified Remote Jobs & Async AI Micro-Gigs Blueprint (EN)](https://telegra.ph/2026-Verified-Remote-Jobs--Async-AI-Micro-Gigs-Blueprint--Free-ATS-Resume-Playbook-12-08)
 - [Sniper de Bugs de Preço, Cupons & Divulga Turbo 24h (PT-BR)](https://telegra.ph/Sniper-de-Bugs-de-Preco-Cupons-Ocultos--Como-Divulgar-Links-Automaticamente-no-Telegram-24h-12-08)
+
+### Diagnostic Quiz, ATS Remote Resume Checker & Ad Copy Builder
+- [🎯 20-Second AI & Faceless Income Diagnostic Quiz (+ .90 / R$ 5,90 7-Day VIP Trial)](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html)
+- [💼 Free ATS Remote Resume Checker & Async USD Income Estimator](https://jr-fernando.github.io/viral-ai-tiktok-hub/testador-curriculo-ats-remoto.html)
+- [📢 Free High-CTR Telegram & WhatsApp Ad Copy Builder](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-copy-divulgacao-telegram.html)
