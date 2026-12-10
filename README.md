@@ -1,5 +1,17 @@
 # 🎬 Awesome Veo 3.1 Consistent Character Prompts, Viral 3s Hooks & Faceless TikTok Shop OS (2026)
 
+## 🟢 NEW (2026): Instant `$2.90` / `R$ 5,90` / `$49 MXN` / `2,90€` 7-Day VIP Trial Passes Live!
+
+- 🎯 **[Take the Free 20-Second Creator & AI Income Quiz](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html)**
+- 🤖 **[Browse All 17 Automated 24/7 Telegram Mini Apps (Interactive Filter Catalog)](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/)**
+- 🎬 **Google Veo 3.1 Fixed Character DNA JSON Template (`$2.90` US Trial / `R$ 5,90` BR Trial)**: [EN Guide](https://jr-fernando.github.io/viral-ai-tiktok-hub/google-veo-3-consistent-character-json-prompt-template.html) • [PT-BR Guia](https://jr-fernando.github.io/viral-ai-tiktok-hub/prompts-google-veo-3-personagem-fixo-json.html)
+- 🛍️ **22-Second Hands-Only TikTok Shop & Free Brand Samples (`$2.90` US / `R$ 5,90` BR)**: [EN Guide](https://jr-fernando.github.io/viral-ai-tiktok-hub/us-tiktok-shop-hands-only-22s-free-samples-script.html) • [PT-BR Guia](https://jr-fernando.github.io/viral-ai-tiktok-hub/como-vender-tiktok-shop-sem-estoque-amostras-gratis.html)
+- 💼 **Verified Async Remote Jobs, AI Rater Gigs & Free ATS Resume Checker**: [EN Guide (`$2.90`)](https://jr-fernando.github.io/viral-ai-tiktok-hub/verified-us-eu-async-remote-jobs-ai-rater-gigs.html) • [PT-BR Guia (`R$ 9,90`)](https://jr-fernando.github.io/viral-ai-tiktok-hub/vagas-home-office-em-dolar-sem-ingles-fluente-ats.html)
+- ⚡ **Brazil Price-Bug & Hidden Coupons VIP Sniper (`R$ 5,90` 7-Day Trial)**: [Guia Oficial](https://jr-fernando.github.io/viral-ai-tiktok-hub/grupo-vip-bugs-de-preco-cupons-telegram.html)
+
+---
+
+
 [![Interactive Tools](https://img.shields.io/badge/Free_Web_Tools-Live_24%2F7-10b981?style=for-the-badge)](https://jr-fernando.github.io/viral-ai-tiktok-hub/)
 [![Veo 3.1 DNA Builder](https://img.shields.io/badge/Veo_3.1_Prompt_Builder-Open_Free-38bdf8?style=for-the-badge)](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-prompts-veo3.html)
 [![3s Hook Generator](https://img.shields.io/badge/3s_Viral_Hook_Generator-Open_Free-f59e0b?style=for-the-badge)](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-ganchos-virais.html)
